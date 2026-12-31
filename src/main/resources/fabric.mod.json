@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "crossbowoptimizer",
+  "version": "${version}",
+  "name": "Crossbow Optimizer (UNOFFICIAL)",
+  "description": "Handles crossbow reloading client-side",
+  "authors": [
+    "Walksy"
+  ],
+  "contributors": [],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Crossbow-Optimizer-1.20.1-Fabric-Backport"
+  },
+  "license": "MIT",
+  "icon": "assets/walksy/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "walksy.crossbowoptimizer.CrossbowOptimizer"
+    ]
+  },
+  "mixins": [
+    "mixin.crossbowoptimizer.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
